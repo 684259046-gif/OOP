@@ -1,0 +1,24 @@
+class Student {
+
+    String name;
+    double score;
+
+    String calculateGrade() {
+        if (score >= 80)
+            return "A";
+        if (score >= 70)
+            return "B";
+        if (score >= 60)
+            return "C";
+        if (score >= 50)
+            return "D";
+        return "F";
+    }
+
+    void displaylnfn() {
+        System.out.println("Name: " + name);
+        System.out.println("Score: " + score);
+        System.out.println("Grade: " + calculateGrade());
+
+    }
+}
